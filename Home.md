@@ -11,29 +11,30 @@ Materials are defined by [JSON](http://en.wikipedia.org/wiki/JSON) files.  These
 ```js
 {
     // This will be used as the name of the materials and liquid.
-    // Defaults recipes will be added based on ores/ingots/blocks/dusts
-    // registered in the oredict based on this name.
+    // Defaults recipes will be added based on ores/ingots/blocks/
+    // dusts registered in the oredict based on this name.
     "name": "adamantium",
 
     // This block will be shown whenever something is being smelted.
-    // It is *required*!  (`renderblockMeta` is not, however, and defaults
-    // to 0.)
-    // (N.B. TiC has two blocks for ores being smelted and ingots/blocks
-    // being smelted - InfiniTiC doesn't.  Yet.)
+    // It is *required*!  (`renderblockMeta` is not, however,
+    // and defaults to 0.)
+    // (N.B. TiC has two blocks for ores being smelted and ingots/
+    // blocks being smelted - InfiniTiC doesn't.  Yet.)
     "renderblock": "simpleores:adamantium_ore",
     "renderblockMeta": 0,
 
-    // Smelting recipes will be added for all of the items listed in the
-    // whitelist automatically.  If there is a block and ingot, casting
-    // recipes will be added for the first block and ingot specified.
+    // Smelting recipes will be added for all of the items listed
+    // in the whitelist automatically.  If there is a block and
+    // ingot, casting recipes will be added for the first block
+    // and ingot specified.
     "whitelist": {
         // These items will be capitalised and prepended with "ore",
-        // "ingot" etc, and recipes will be added for all items registered in
-        // the ore dictionary under those names.
+        // "ingot" etc, and recipes will be added for all items
+        // registered in the ore dictionary under those names.
         "oreDict": ["adamantite"],
 
-        // ingots  and dust will smelt to one ingot's worth of liquid.
-        // Items are registered in minetweaker style
+        // ingots  and dust will smelt to one ingot's worth of
+        // liquid.  Items are registered in minetweaker style
         // (modid:itemname[:optional_damagevalue] or ore:oredictname).
         "ingot": ["ore:ingotAdamantine"],
         "dust": ["simpleores:adamantium_dust"],
