@@ -6,6 +6,8 @@
 
 Materials are defined by [JSON](http://en.wikipedia.org/wiki/JSON) files.  These files can be anywhere under the `config/infinitic` directory, including in subdirectories if you want to organise your files more easily that way.  Currently, one file can only define one material.
 
+Note for those who would like to make config "packs": InfiniTiC will automatically read any zipfiles that are in the config directory (or subdirectories).  This means you can zip all of your configs together into one easily-distributable .zip archive, and just hand that out to people.  No unzipping required!
+
 ## What should a material file look like?
 
 ```js
