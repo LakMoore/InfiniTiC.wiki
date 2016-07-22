@@ -22,8 +22,10 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
     // and defaults to 0.)
     // (N.B. TiC has two blocks for ores being smelted and ingots/
     // blocks being smelted - InfiniTiC doesn't.  Yet.)
-    "renderblock": "simpleores:adamantium_ore",
+    "renderblock": "simpleores:adamantium_block",
     "renderblockMeta": 0,
+    "renderore": "simpleores:adamantium_ore",
+    "renderoreMeta": 0,
 
     // Smelting recipes will be added for all of the items listed
     // in the whitelist automatically.  If there is a block and
