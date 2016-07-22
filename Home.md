@@ -33,19 +33,19 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
         // These items will be capitalised and prepended with "ore",
         // "ingot" etc, and recipes will be added for all items
         // registered in the ore dictionary under those names.
-        "oreDict": ["adamantite"],
+        "oredict": ["adamantite"],
 
         // ingots  and dust will smelt to one ingot's worth of
         // liquid.  Items are registered in minetweaker style
         // (modid:itemname[:optional_damagevalue] or ore:oredictname).
-        "ingot": ["ore:ingotAdamantine"],
-        "dust": ["simpleores:adamantium_dust"],
+        "ingots": ["ore:ingotAdamantine"],
+        "dusts": ["simpleores:adamantium_dust"],
 
         // Blocks will smelt to nine ingot's worth of liquid.
-        "block": [],
+        "blocks": [],
 
         // Ores will smelt to two ingot's worth of liquid.
-        "ore": []
+        "ores": []
     },
 
     // The blacklist will prevent a recipe that would be added
@@ -54,8 +54,8 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
     // can have all of the same keys as the `whitelist` object,
     // neither of them need to use all of the keys.
     "blacklist": {
-        "oreDict": ["adamantiodic_material"],
-        "ore": ["simpleores:adamantium_ore"]
+        "oredict": ["adamantiodic_material"],
+        "ores": ["simpleores:adamantium_ore"]
     },
 
     // The data values that the tool will have.
@@ -76,6 +76,11 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
         // This is used to define the colour of the tool,
         // and also the colour of the liquid.
         "color": "#3B5323"
+        "temperature": 200,
+        "drawspeed": 100,
+        "projectilespeed": 1.0,
+        "projectilemass": 2.0,
+        "projectilefragility": 0.9 
     },
 
     // The name of the material in various languages.
