@@ -91,9 +91,9 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
     // bucket = the name of the bucket
     // To add more languages just add another object with the 4 elements
     "localizations": [{
- 	"locale": "en_US",
- 	"solid": "Adamantium",
- 	"liquid": "Molten Adamantium",
- 	"bucket": "Adamantium Bucket"
-     }]
+        "locale": "en_US",
+        "solid": "Adamantium",
+        "liquid": "Molten Adamantium",
+        "bucket": "Adamantium Bucket"
+    }]
 }
