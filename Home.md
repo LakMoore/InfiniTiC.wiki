@@ -86,9 +86,14 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
     },
 
     // The name of the material in various languages.
-    // InfiniTiC currently assumes that the material, 
-    // the liquid, and the tool will all have the same name.
-    "localizations": [
-        ["en_US", "Adamantium"]
-    ]
+    // solid = the material and the tool.
+    // liquid = the name of the fluid
+    // bucket = the name of the bucket
+    // To add more languages just add another object with the 4 elements
+    "localizations": [{
+ 	"locale": "en_US",
+ 	"solid": "Adamantium",
+ 	"liquid": "Molten Adamantium",
+ 	"bucket": "Adamantium Bucket"
+     }]
 }
