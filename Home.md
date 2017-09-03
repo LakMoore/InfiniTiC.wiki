@@ -10,7 +10,9 @@ Note for those who would like to make config "packs": InfiniTiC will automatical
 
 ## I made a file but it doesn't work!
 
-First, please validate your JSON using an online tool like, JSONLint [https://jsonlint.com](https://jsonlint.com)
+First, please validate your JSON using an online tool like JSONLint, which can be found here: [https://jsonlint.com](https://jsonlint.com)
+
+You should ensure that your JSON validates correctly before trying again.
 
 ## What should a material file look like?
 
