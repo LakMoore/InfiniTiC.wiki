@@ -8,6 +8,10 @@ Materials are defined by [JSON](http://en.wikipedia.org/wiki/JSON) files.  These
 
 Note for those who would like to make config "packs": InfiniTiC will automatically read any zipfiles that are in the config directory (or subdirectories).  This means you can zip all of your configs together into one easily-distributable .zip archive, and just hand that out to people.  No unzipping required!
 
+## I made a file but it doesn't work!
+
+First, please validate your JSON using an online tool like, JSONLint [https://jsonlint.com](https://jsonlint.com)
+
 ## What should a material file look like?
 
 ```js
