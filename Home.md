@@ -18,9 +18,9 @@ You should ensure that your JSON validates correctly before trying again.
 
 Infini-TiC can help you with that.  Load up the game with Infini-TiC installed (it doesn't matter whether you have any JSON files yet or not!).  With the item in your hand type `/infinitic hand` or `/infini hand` or `/it hand` (for short).
 
-The name of the item along with any OreDictionary Entries will be shown in the chat window and also copied to your operating system's clipboard!!
+The name of the item, along with any OreDictionary Entries, will be shown in the chat window and also copied to your operating system's clipboard!!
 
-Alternatively, with an empty hand you will be shown the name of the block you are looking at.
+Alternatively, issuing the same command with an empty hand will provide the name of the block you are looking at.
 
 ## What should a material file look like?
 
