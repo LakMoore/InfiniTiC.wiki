@@ -1,4 +1,5 @@
-`{
+`
+{
     // This will be used as the name of the materials and liquid.
     // Defaults recipes will be added based on ores/ingots/blocks/
     // dusts registered in the oredict based on this name.
@@ -83,4 +84,5 @@
         "liquid": "Molten Adamantium",
         "bucket": "Adamantium Bucket"
     }]
-}`
+}
+`
