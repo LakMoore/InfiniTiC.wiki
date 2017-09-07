@@ -43,8 +43,8 @@
 		"localizations": [{
 			"__comment": "The name of the material in various languages.  solid = the material and the tool.  liquid = the name of the fluid.  bucket = the name of the bucket.  To add more languages just add another object with the 4 elements",
 			"locale": "en_US",
-			"solid": "Diamond2",
-			"liquid": "Molten Diamond2",
-			"bucket": "Diamond2 Bucket"
+			"solid": "Diamond",
+			"liquid": "Molten Diamond",
+			"bucket": "Diamond Bucket"
 		}]
 	}
