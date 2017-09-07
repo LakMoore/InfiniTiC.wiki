@@ -1,4 +1,4 @@
-# InfiniTiC
+# Infini-TiC
 
 > Because sometimes just going extra isn't going far enough...
 
@@ -6,7 +6,7 @@
 
 Materials are defined by [JSON](http://en.wikipedia.org/wiki/JSON) files.  These files can be anywhere under the `config/infinitic` directory, including in subdirectories if you want to organise your files more easily that way.  Currently, one file can only define one material.
 
-Note for those who would like to make config "packs": InfiniTiC will automatically read any zipfiles that are in the config directory (or subdirectories).  This means you can zip all of your configs together into one easily-distributable .zip archive, and just hand that out to people.  No unzipping required!
+Note for those who would like to make config "packs": Infini-TiC will automatically read any zipfiles that are in the config directory (or subdirectories).  This means you can zip all of your configs together into one easily-distributable .zip archive, and just hand that out to people.  No unzipping required!
 
 ## I made a file but it doesn't work!
 
@@ -18,5 +18,5 @@ You should ensure that your JSON validates correctly before trying again.
 
 The formatting of the file and the available parameters differ, depending upon the version of Minecraft.
 
-[JSON Format for 1.7.10](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.7.10)
-[JSON Format for 1.8.9](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.8.9)
+*[JSON Format for 1.7.10](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.7.10)
+*[JSON Format for 1.8.9](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.8.9)
