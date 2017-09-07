@@ -1,7 +1,10 @@
 	{
+		"__comment-name": "An OreDictionary entry will be made (if one does not already exist) using this name.",
 		"name": "Diamond",
+		"__comment-color": "The three colors are all in the format #AARRGGBB.  Tinkers won't let you have fully transparent materials!",
 		"textColor": "#FF45ACA5",
 		"whitelist": {
+			"__comment": "Everything in the whitelist will be added to the OreDictionary with the above name.",
 			"oredict": [],
 			"ingots": [],
 			"nuggets": [],
@@ -11,6 +14,7 @@
 			"ores": ["minecraft:diamond_ore"]
 		},
 		"blacklist": {
+			"__comment": "Optionally use the blacklist to exclude specific items.",
 			"oredict": [],
 			"ores": []
 		},
@@ -20,8 +24,10 @@
 			"viscosity": 10000,
 			"temperature": 1000,
 			"luminosity": 10,
+			"__comment": "rarity can be COMMON, UNCOMMON, RARE or EPIC",
 			"rarity": "COMMON"
 		},
+		"__comment": "If you do not want to be able to craft the Tool Forge (using blocks of this material) set the following to false.",
 		"canCraftToolForge": true,
 		"toolData": {
 			"harvestLevel": 3,
