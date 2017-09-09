@@ -57,6 +57,8 @@
 			"__arrows_comment": "Following example stats are for feather fletchings.  Set to 0 to disable.",
 			"accuracy": 1.0,
 			"fletchingModifier": 1.0
+		        "__traits_comment": "Optional list of traits to be applied whenever possible to tools made of this material.  Use /infinitic traits in-game to see the full list!",
+		        "traits": ["sharp", "ecological", "stonebound"]
 		},
 		"localizations": [{
 			"__comment": "The name of the material in various languages.  solid = the material and the tool.  liquid = the name of the fluid.  bucket = the name of the bucket.  To add more languages just add another object with the 4 elements",
