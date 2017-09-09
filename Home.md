@@ -27,4 +27,4 @@ Alternatively, issuing the same command with an empty hand will provide the name
 The formatting of the file and the available parameters differ, depending upon the version of Minecraft.
 
  - [JSON Format for 1.7.10](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.7.10)
- - [JSON Format for 1.8.9](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.8.9)
+ - [JSON Format for 1.8.9 (and above)](https://github.com/LakMoore/InfiniTiC/wiki/JSON-Format-for-1.8.9)
