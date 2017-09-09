@@ -34,6 +34,7 @@
 			"durability": 500,
 			"__harvestLevel_comment": "0=STONE, 1=IRON, 2=DIAMOND, 3=OBSIDIAN, 4=COBALT",
 			"harvestLevel": 3,
+			"__extraDurability_comment": "Durability added (or removed!) by a binding (or similar) of this material.",
 			"extraDurability": -200,
 			"__miningSpeed_comment": "Usually between 1 and 10",
 			"miningSpeed": 7,
