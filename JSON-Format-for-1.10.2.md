@@ -1,7 +1,7 @@
 	{
 		"__name_comment": "An OreDictionary entry will be made (if one does not already exist) using this name.",
 		"name": "Diamond",
-		"__color_comment": "The three colors are all in the format #AARRGGBB.  Tinkers won't let you have fully transparent materials!",
+		"__color_comment": "The three colors are all in the format #AARRGGBB.  Tinkers will change fully transparent materials to fully opaque!",
 		"textColor": "#FF45ACA5",
 		"whitelist": {
 			"__comment": "Everything in the whitelist will be added to the OreDictionary with the above name.",
