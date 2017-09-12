@@ -1,6 +1,8 @@
 	{
 		"__name_comment": "An OreDictionary entry will be made (if one does not already exist) using this name.",
 		"name": "Diamond",
+		"__make_comment": "A list of materials to be made by the mod.  Currently only 'fluid' is valid, which will cause the fluid to be made and recipes to use the smeltery.  Use an empty array to NOT make a fluid, any parts defined below to be crafted using solid materials and the part builder instead.",
+		"make": ["fluid"],
 		"__color_comment": "The three colors are all in the format #AARRGGBB.  Tinkers will change fully transparent materials to fully opaque!",
 		"textColor": "#FF45ACA5",
 		"whitelist": {
