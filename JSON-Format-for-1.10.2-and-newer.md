@@ -58,7 +58,7 @@
 			"bonusAmmo": 0.0,
 			"__arrows_comment": "Following example stats are for feather fletchings.  Set to 0 to disable.",
 			"accuracy": 1.0,
-			"fletchingModifier": 1.0
+			"fletchingModifier": 1.0,
 		        "__traits_comment": "Optional list of traits to be applied generally to parts made of this material.  Use /infinitic traits in-game to see the full list!",
 		        "traits": ["stonebound"],
 		        "__specific_traits_comment": "Optional lists of traits to be applied to specific parts made of this material.  Use /infinitic traits in-game to see the full list!",
