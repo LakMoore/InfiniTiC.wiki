@@ -43,6 +43,7 @@
 			"__attack_comment": "Usually between 0 and 10 (in 1/2 hearts, so divide by 2 for damage in hearts)",
 			"attack": 6.0,
 			"handleModifier": 2,
+			"handleDurability": 200,
 			"color": "#FF45ACA5",
 			"temperature": 200,
 			"__projectiles_comment": "Set to true to enable building Shurikens",
